@@ -2,7 +2,7 @@
 
 All HKCC lawn bowls league **line-up posts** (team selections), exported from Apple Notes.
 
-_30 posts · exported 2026-11-16_
+_31 posts · updated 2026-11-30_
 
 Each post is a Markdown file in [`lineups/`](lineups/), with the original posting date.
 
@@ -38,3 +38,4 @@ Each post is a Markdown file in [`lineups/`](lineups/), with the original postin
 | 28 | 🟢 WEEK 27  – LINE-UP OUT! 🟢 | 2026-05-04 | [week-27-line-up-out.md](lineups/week-27-line-up-out.md) |
 | 29 | 🟢 WEEK 30 – LINE-UP OUT! 🟢 | 2026-10-19 | [week-30-line-up-out.md](lineups/week-30-line-up-out.md) |
 | 30 | 🟢 TRIPLES LEAGUE 2026 IS HERE! 🟢 | 2026-11-16 | [triples-season-opener.md](lineups/triples-season-opener.md) |
+| 31 | 🟢 LINE-UP OUT – 5 DECEMBER 🟢 | 2026-11-30 | [lineup-05dec.md](lineups/lineup-05dec.md) |
